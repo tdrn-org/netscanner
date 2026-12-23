@@ -16,5 +16,5 @@
 
 package netscanner
 
-//go:generate go run -tags=tools github.com/swaggo/swag/cmd/swag fmt -g server_api.go
-//go:generate go run -tags=tools github.com/swaggo/swag/cmd/swag init -g server_api.go -o api
+//go:generate go tool swag fmt -g server_api.go
+//go:generate go tool swag init -g server_api.go -o api

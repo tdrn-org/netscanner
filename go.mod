@@ -19,8 +19,8 @@ require (
 	github.com/tdrn-org/go-conf v0.0.11
 	github.com/tdrn-org/go-database v0.1.12
 	github.com/tdrn-org/go-diff v0.1.7
-	github.com/tdrn-org/go-httpserver v0.1.7
-	github.com/tdrn-org/go-log v0.6.4
+	github.com/tdrn-org/go-httpserver v0.1.8
+	github.com/tdrn-org/go-log v0.6.5
 	github.com/tdrn-org/go-tlsconf v0.0.15
 	golang.org/x/text v0.45.0
 	google.golang.org/grpc v1.86.0
